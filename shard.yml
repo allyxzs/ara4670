@@ -1,0 +1,10 @@
+name: ara4670
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rapid Prototyping Planner — Local rapid prototyping planner with goals, tasks, deadlines and on-device reminders (ARA 4670, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4670:
+    main: src/main.cr
